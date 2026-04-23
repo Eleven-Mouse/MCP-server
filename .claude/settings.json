@@ -6,8 +6,8 @@
         "hooks": [
           {
             "type": "command",
-            "if": "Bash(git commit*)",
-            "command": "java -jar \"C:/Users/33313/Desktop/Diffguard/diffguard/target/diffguard-1.0.0.jar\" review --staged 2>&1",
+            "if": "Bash(git commit *)",
+            "command": "\"D:/Environment/JDK21/bin/java.exe\" -jar \"C:/Users/33313/Desktop/Diffguard/diffguard/target/diffguard-1.0.0.jar\" review --staged 2>&1",
             "timeout": 120,
             "statusMessage": "DiffGuard: Running AI code review..."
           }
