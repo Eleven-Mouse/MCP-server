@@ -2,13 +2,6 @@
 
   <h1 align="center">Java MCP Server</h1>
 
-  <h3 align="center">Building an MCP Server From Scratch — Zero SDK, Pure Java</h3>
-
-  <p align="center">
-    No MCP SDK dependency. The entire protocol layer built by hand:<br>
-    JSON-RPC 2.0 codec / Transport / State Machine / Annotation-driven Tool System<br>
-    All from scratch
-  </p>
 
   <p align="center">
     <b>Language:</b>

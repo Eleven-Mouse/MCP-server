@@ -2,13 +2,7 @@
 
   <h1 align="center">Java MCP Server</h1>
 
-  <h3 align="center">从零手搓一个 MCP Server — 零 SDK，纯 Java</h3>
 
-  <p align="center">
-    不依赖任何 MCP SDK，从协议层开始徒手搭建：<br>
-    JSON-RPC 2.0 编解码 / 传输层 / 状态机 / 注解驱动工具系统<br>
-    全部从零实现
-  </p>
 
   <p align="center">
     <b>Language:</b>
@@ -31,7 +25,7 @@
 
 一个纯 Java 从零实现的 MCP (Model Context Protocol) Server。
 
-当别人在用 SDK 一行搞定的时候，我选择把整个协议层拆开、读懂、再自己写一遍：
+
 
 - **JSON-RPC 2.0 编解码器** — 基于字段检测的多态消息解码
 - **传输层** — 可插拔的 Transport 接口 + Stdio 实现
