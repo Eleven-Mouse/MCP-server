@@ -321,3 +321,4 @@ resourceRegistry.register(new MyCustomResource());
 ## 许可证
 
 [MIT](LICENSE)
+// test comment
