@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "java-mcp-server": {
+      "command": "java",
+      "args": ["-Dfile.encoding=UTF-8", "-Dstdout.encoding=UTF-8", "-jar", "c:/Users/33313/Desktop/MCP-server/target/java-mcp-server-1.0.0.jar"]
+    }
+  }
+}

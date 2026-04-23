@@ -1,0 +1,6 @@
+{
+  "enabledMcpjsonServers": [
+    "java-mcp-server"
+  ],
+  "enableAllProjectMcpServers": true
+}
