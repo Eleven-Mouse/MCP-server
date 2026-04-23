@@ -26,5 +26,8 @@ bin/
 ### VS Code ###
 .vscode/
 
+### Maven build output ###
+target/
+
 ### Mac OS ###
 .DS_Store
